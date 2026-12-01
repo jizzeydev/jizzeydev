@@ -19,11 +19,11 @@ Fundé [Se Remonta](https://seremonta.cl), una plataforma de cursos que ya usan 
 
 ### 🛠️ Stack
 
-**Frontend:** TypeScript · React · Next.js · Tailwind · Radix UI
-**Backend y datos:** Supabase · PostgreSQL (Neon) · Drizzle ORM · Better Auth · Resend
-**IA:** Claude Code (skills, agentes, MCP) · ElevenLabs · pipelines de video con Remotion
-**Motion y 3D:** Three.js · GSAP · Motion · Lottie
-**Deploy:** Vercel
+- **Frontend:** TypeScript · React · Next.js · Tailwind · Radix UI
+- **Backend y datos:** Supabase · PostgreSQL (Neon) · Drizzle ORM · Better Auth · Resend
+- **IA:** Claude Code (skills, agentes, MCP) · ElevenLabs · pipelines de video con Remotion
+- **Motion y 3D:** Three.js · GSAP · Motion · Lottie
+- **Deploy:** Vercel
 
 ### 📈 Marketing
 
