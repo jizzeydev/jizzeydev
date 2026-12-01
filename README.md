@@ -1,6 +1,6 @@
 ## Hola, soy Jesús 👋
 
-Ingeniero Civil UC. Construyo productos **full-stack** para educación y automatizo todo lo que puedo con **IA**.
+Estudiante de Ingeniería en la UC. Construyo productos **full-stack** para educación y automatizo todo lo que puedo con **IA**.
 Fundé [Se Remonta](https://seremonta.cl), una plataforma de cursos que ya usan **+500 alumnos**, y hoy desarrollo casi todo *AI-first* con Claude Code: skills, agentes y servidores MCP.
 
 📍 Santiago, Chile · 💼 Abierto a proyectos de desarrollo web, IA y marketing
