@@ -15,8 +15,6 @@ Fundé [Se Remonta](https://seremonta.cl), una plataforma de cursos que ya usan 
 | **PAESin** | App full-stack de preparación PAES + NEM con backoffice de contenido. Monorepo con web y app móvil en camino. | Next.js 15 · Drizzle ORM · Supabase · pnpm workspaces · Expo |
 | **Team Cyborg** | Sitio, portal de alumnos y panel de mensualidades para un team de MMA. Login sin contraseña por correo. | Next.js 16 · Neon Postgres · Drizzle · Better Auth · Resend · Vercel Blob |
 | **Bloxitoons** | Canal de YouTube con episodios animados 100% con código y voces generadas con IA, orquestado con skills de Claude Code. | Canvas · Remotion · ElevenLabs · Claude Code |
-| **Clipper para streams** | Plugin de Claude Code (16 skills) que detecta los picos de un stream en vivo y entrega clips verticales listos para publicar. | Python · Claude Code · FFmpeg |
-
 ### 🛠️ Stack
 
 - **Frontend:** TypeScript · React · Next.js · Tailwind · Radix UI
